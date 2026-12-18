@@ -1,4 +1,8 @@
 
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -22,13 +26,16 @@ body {
     line-height: 1.7;
 }
 
-/* NAVBAR */
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
 
 header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(255,255,255,0.96);
+    background: rgba(255,255,255,0.97);
     box-shadow: 0 2px 15px rgba(0,0,0,0.06);
 }
 
@@ -78,7 +85,10 @@ header {
     cursor: pointer;
 }
 
-/* HOME */
+
+/* ==============================
+   HOME SECTION
+============================== */
 
 .hero {
     min-height: 620px;
@@ -180,7 +190,10 @@ header {
     box-shadow: 0 10px 35px rgba(117,85,232,0.25);
 }
 
-/* GENERAL SECTIONS */
+
+/* ==============================
+   GENERAL SECTIONS
+============================== */
 
 .section {
     padding: 85px 10%;
@@ -202,7 +215,10 @@ header {
     margin-bottom: 35px;
 }
 
-/* ABOUT */
+
+/* ==============================
+   ABOUT SECTION
+============================== */
 
 .about-card {
     max-width: 850px;
@@ -228,7 +244,10 @@ header {
     margin: 25px 0;
 }
 
-/* CARDS */
+
+/* ==============================
+   SKILLS AND PROJECTS CARDS
+============================== */
 
 .card-grid {
     max-width: 1150px;
@@ -247,6 +266,7 @@ header {
     box-shadow: 0 5px 20px rgba(0,0,0,0.05);
     border: 1px solid #eeeafc;
     transition: 0.3s;
+
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -285,9 +305,69 @@ header {
     min-height: 245px;
 }
 
-/* RESUME */
 
-.resume-card,
+/* ==============================
+   CERTIFICATIONS SECTION
+============================== */
+
+#certificates .card-grid {
+    max-width: 1150px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+#certificates .info-card {
+    min-height: 280px;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 15px;
+    background: white;
+    text-align: center;
+}
+
+#certificates .info-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 12px 30px rgba(117,85,232,0.15);
+}
+
+#certificates .info-card h3 {
+    font-size: 19px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+#certificates .info-card p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.certificate-date {
+    display: block;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* ==============================
+   INTERESTS SECTION
+============================== */
+
+#interests .info-card {
+    min-height: 220px;
+    justify-content: center;
+}
+
+
+/* ==============================
+   CONTACT SECTION
+============================== */
+
 .contact-card {
     max-width: 700px;
     margin: 30px auto 0;
@@ -296,13 +376,10 @@ header {
     border-radius: 15px;
 }
 
-.resume-card p,
 .contact-card p {
     color: var(--text);
     margin: 15px 0;
 }
-
-/* CONTACT */
 
 .contact-links {
     display: flex;
@@ -326,7 +403,10 @@ header {
     transform: translateY(-3px);
 }
 
-/* FOOTER */
+
+/* ==============================
+   FOOTER
+============================== */
 
 footer {
     text-align: center;
@@ -342,7 +422,10 @@ footer a {
     text-decoration: none;
 }
 
-/* RESPONSIVE DESIGN */
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
 
 @media (max-width: 900px) {
 
@@ -385,7 +468,16 @@ footer a {
     .card-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    #certificates .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
 
 @media (max-width: 600px) {
 
@@ -398,6 +490,10 @@ footer a {
     }
 
     .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #certificates .card-grid {
         grid-template-columns: 1fr;
     }
 
@@ -415,12 +511,19 @@ footer a {
     }
 
     .about-card,
-    .resume-card,
     .contact-card {
         padding: 25px 18px;
     }
 
     .social-links {
         flex-wrap: wrap;
+    }
+
+    .certificate-date {
+        font-size: 12px;
+    }
+
+    .contact-links {
+        flex-direction: column;
     }
 }
